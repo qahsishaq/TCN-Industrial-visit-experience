@@ -1,4 +1,4 @@
-# TCN-Industrialvisit-experience
+![photo_2025-11-30_21-23-55](https://github.com/user-attachments/assets/07eb283e-0005-41b0-8776-c937f28f8a54)# TCN-Industrialvisit-experience
 INDUSTRIAL VISIT: TRANSMISSION COMPANY OF NIGERIA, GANMO.
 On Thursday, I was privileged to visit the TCN Ganmo branch power substation in Ilorin.
  	Before the visit, I had watched videos about the role of a substation in the electricity transmission stage and the main electrical equipment that comprise the power transmission infrastructure. Compared to watching a video about a substation, seeing the isolators (switch) with different designs, CVT transformers, power transformers, circuit breakers, wave trap, OPGW cables and other electrical equipment, facilitated a deeper understanding.
